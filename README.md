@@ -38,14 +38,14 @@ Technologies below are drawn from the tools and dependencies present in my publi
 
 | Project | Overview | Technologies |
 |---|---|---|
-| [**CareerMind**](https://github.com/Hasini31/CareerMind) | Agentic career assistant repository with resume context, career conversations, job search, retrieval, and graph-backed context. | Python, FastAPI, LangGraph, LangChain, FAISS, Neo4j, PostgreSQL |
-| [**WebShield**](https://github.com/Hasini31/wedshield) | Java application for website and API security testing, including API specification parsing, analysis, and a desktop interface. | Java 21, Spring Boot, JavaFX, Maven, MySQL, OpenAPI |
-| [**JobSync AI**](https://github.com/Hasini31/JobSync-AI-Intelligent-Job-Discovery-Automation-) | n8n workflow for job discovery, duplicate tracking, resume-draft preparation, and email/Drive delivery; applications remain human-reviewed. | n8n, Apify, Supabase, PostgreSQL, Gemini, JavaScript, LaTeX |
-| [**PredictiveMaintainance**](https://github.com/Hasini31/PredictiveMaintainance) | Predictive-maintenance research/demo based on the AI4I 2020 dataset, with model training, explainability, and local document retrieval. | Python, scikit-learn, XGBoost, LightGBM, CatBoost, SHAP, ChromaDB |
-| [**Wishlist-Gifting**](https://github.com/Hasini31/Wishlist-Gifting) | Full-stack shared wishlist application with item reservation, authentication, notifications, and product-image handling. | React, Vite, Express, MongoDB, JWT, Mongoose, Nodemailer |
-| [**RecruitIQ**](https://github.com/Hasini31/RecruitIQ) | Repository for a multi-agent HR assistant, with retrieval, a Gradio interface, tests, and deployment configuration. | Python, FastAPI, LangChain, LangGraph, ChromaDB, FAISS |
+| [**CareerMind**](https://github.com/Hasini31/CareerMind) | Agentic career assistant with resume-aware conversations, job search, corrective RAG, graph-backed context, and response evaluation. | Python, FastAPI, LangGraph, MCP, FAISS, Neo4j, PostgreSQL, Docker, AWS |
+| [**Blockchain Supply Chain Tracker**](https://github.com/Hasini31/Blockchain-Based-Supply-Chain-Tracking-System) | Wine traceability from producer to retailer, with role-based access, ERC-1155 batches, transfer approvals, and on-chain records; deployed to Sepolia. | Solidity, TypeScript, Next.js, ERC-1155, The Graph, Sepolia |
+| [**AI Email Triage**](https://github.com/Hasini31/Intelligent-Email-Priority-and-Deadline-Tracker) | Turns a shared inbox into a ticket workflow: classifies and validates messages, tracks SLAs, alerts on urgent or overdue work, and prepares human-reviewed reply drafts. | n8n, OpenAI, PostgreSQL, Gmail API, Telegram Bot API, Docker Compose |
+| [**Voice-Based Concept Understanding Analyzer**](https://github.com/Hasini31/Voice_Based_Concept_Understanding_Analyser_VBCUA) | Evaluates spoken explanations using transcription, semantic and audio analysis, visual feedback, and generated PDF reports. | Python, Whisper, Sentence-BERT, Librosa, FastAPI, Streamlit, Node.js |
+| [**Aegis Predictive Maintenance**](https://github.com/Hasini31/PredictiveMaintainance) | Research prototype for machine-failure classification with local SHAP explanations and document retrieval; evaluated on the synthetic AI4I 2020 dataset. | Python, FastAPI, scikit-learn, SHAP, ChromaDB, Groq |
+| [**RecruitIQ**](https://github.com/Hasini31/RecruitIQ) | Multi-agent HR assistant for employee questions, combining retrieval over a knowledge base, a web interface, and webhook integrations. | Python, FastAPI, LangChain, LangGraph, ChromaDB, FAISS |
 
-Project descriptions summarize repository contents and README claims. They are not independent verification of production readiness or personal contribution scope; forked and collaborative projects should be understood in that context.
+Project summaries are based on each repository's documentation. Research prototypes and demos should not be treated as production or professional advice systems.
 
 ## GitHub
 
@@ -61,12 +61,9 @@ These community-hosted cards may be unavailable or rate-limited. See the [GitHub
 ## Research and Open Source
 
 - **Research interests:** continual and self-supervised learning, image representation learning, machine learning evaluation, retrieval systems, and agentic applications.
-- **DTC-SSL:** I could not locate a public repository with this name among the 22 repositories audited, so I have not described it as an implemented project here.
-- **Open source:** My public repositories include standalone projects and forks of upstream projects. I aim to make attribution and individual contributions clear in project documentation.
+- **Open source:** My public repositories include both original projects and upstream forks; project documentation identifies their scope and setup.
 - **Currently exploring:** reliable LLM applications, retrieval-augmented generation, multi-agent orchestration, and maintainable backend systems.
 
 ## Contact
 
 - [GitHub](https://github.com/Hasini31)
-
-LinkedIn and LeetCode links are omitted until their exact profile URLs can be verified.
